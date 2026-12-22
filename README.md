@@ -11,7 +11,6 @@
   
   ![](https://komarev.com/ghpvc/?username=exilediscduo&style=plastic&color=5b873b&label=(ᵔ‿ᵔ)+.+.+&base=1834)
 
-  <hr>
 
    <p> </p>
 
