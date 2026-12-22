@@ -1,7 +1,9 @@
 <!-- Centered Header Section -->
 <div align="center">
 
-
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/9fe1f964-1b3d-4332-aa8d-671c5f2fac3c" width="800" />
+</p>
 
 <hr>
 
@@ -36,3 +38,5 @@
 
 #5b873b
 
+
+<img width="500" height="33" alt="trees n sky divider" src="https://github.com/user-attachments/assets/9fe1f964-1b3d-4332-aa8d-671c5f2fac3c" />
